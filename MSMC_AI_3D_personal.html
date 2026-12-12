@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d63c7">
+<title>MSMC AI 3D — Bản cá nhân</title>
+<style>
+:root{--blue:#1268cf;--blue2:#084c9e;--ink:#142e4d;--muted:#6b829c;--line:#dfebf8;--bg:#f4f8fe}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,calc((100% - 1020px)/2))}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:850}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(140deg,#278bfa,#074b9d);display:grid;place-items:center;color:white;font-size:21px}.pill{background:#eaf4ff;color:#1766bd;padding:7px 11px;border-radius:30px;font-size:11px;font-weight:800;letter-spacing:.5px}
+main{max-width:950px;margin:auto;padding:36px 16px 60px}.hero{text-align:center;margin-bottom:24px}.eyebrow{color:var(--blue);font-size:11px;font-weight:850;letter-spacing:1.6px}.hero h1{font-size:clamp(32px,6vw,48px);letter-spacing:-1.5px;margin:9px 0}.hero h1 span{color:var(--blue)}.hero p{color:var(--muted);margin:0}
+.private{display:flex;gap:11px;align-items:flex-start;background:#eaf5ff;border:1px solid #cfe5ff;color:#174f8c;padding:13px 15px;border-radius:14px;font-size:13px;line-height:1.5;margin:0 0 16px}.private strong{display:block;margin-bottom:2px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:21px;padding:20px;box-shadow:0 12px 38px #174a7b0b}.label{display:block;font-size:14px;font-weight:800;margin:0 0 9px}
+textarea{width:100%;min-height:125px;border:1px solid #d7e5f5;border-radius:14px;padding:14px;font:15px/1.55 system-ui;resize:vertical;outline:none;color:var(--ink);background:#fbfdff}textarea:focus{border-color:#75afea;box-shadow:0 0 0 3px #e5f2ff}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.field{flex:1;min-width:140px}.field select{width:100%;padding:11px;border:1px solid #d7e5f5;border-radius:11px;background:#fff;color:var(--ink);font-size:13px}
+.upload{border:1.5px dashed #a9c8eb;background:#f8fbff;border-radius:13px;padding:13px;margin-top:12px}.upload strong{font-size:13px}.upload small{display:block;color:var(--muted);margin:3px 0 8px}.upload input{font-size:13px;max-width:100%}
+.actions{display:flex;gap:9px;margin-top:15px;flex-wrap:wrap}button{cursor:pointer;font-weight:800;border:0;border-radius:12px;padding:12px 16px}.primary{background:linear-gradient(120deg,#1680ed,#0754b5);color:white;box-shadow:0 7px 16px #1268cf2b}.soft{background:#edf5ff;color:#155cae}.note{font-size:11px;color:#778ba2;line-height:1.55;margin:12px 1px 0}
+.examples{margin-top:18px}.examples h3{font-size:15px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #dce9f8;background:#fff;color:#315d89;border-radius:30px;padding:9px 12px;font-size:12px}
+.result{display:none;margin-top:18px}.result.show{display:block}.preview{min-height:120px;border:1px solid var(--line);background:#f4f8fe;border-radius:14px;padding:14px;display:grid;place-items:center;text-align:center;color:var(--muted)}.preview img{max-width:100%;max-height:360px;border-radius:10px}
+.safety{margin-top:17px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px}.safety h3{font-size:14px;margin:0 0 7px}.safety p{font-size:12px;line-height:1.6;color:var(--muted);margin:0}
+footer{text-align:center;color:#8a9db2;font-size:11px;padding:0 15px 25px}
+@media(max-width:600px){header{padding:0 14px}.pill{font-size:9px}main{padding-top:28px}.panel{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">✦</div>MSMC AI</div><div class="pill">CHẾ ĐỘ CÁ NHÂN</div></header>
+<main>
+<section class="hero"><div class="eyebrow">PRIVATE PERSONAL 3D STUDIO</div><h1>MSMC AI <span>3D</span></h1><p>Không gian thử nghiệm tạo ý tưởng nhân vật hoạt hình 3D của riêng bạn.</p></section>
+<div class="private"><div style="font-size:21px">🔒</div><div><strong>Bản dùng cá nhân</strong>Trang này là tệp demo chạy trên thiết bị của bạn. Không có tài khoản công khai, không có chức năng đăng bài hay chia sẻ. Ảnh tham khảo chỉ được xem trước trong trình duyệt, không tự tải lên máy chủ.</div></div>
+<section class="panel">
+<label class="label" for="prompt">Mô tả nhân vật hoặc cảnh 3D</label>
+<textarea id="prompt" placeholder="Ví dụ: Một cô gái tiên hiệp hoạt hình 3D, tóc đen búi hai bên, phụ kiện xanh ngọc, đôi mắt to long lanh, trang phục cổ trang màu xanh..."></textarea>
+<div class="row">
+<div class="field"><label class="label" for="style">Phong cách</label><select id="style"><option>Donghua 3D</option><option>Hoạt hình 3D dễ thương</option><option>Nhân vật game 3D</option><option>Fantasy / tiên hiệp 3D</option><option>Chibi 3D</option></select></div>
+<div class="field"><label class="label" for="ratio">Tỷ lệ ảnh</label><select id="ratio"><option>Dọc 9:16</option><option>Vuông 1:1</option><option>Ngang 16:9</option><option>Chân dung 4:5</option></select></div>
+</div>
+<div class="upload"><strong>🖼️ Ảnh tham khảo (không bắt buộc)</strong><small>Chọn ảnh trên thiết bị. Ảnh chỉ hiển thị cục bộ trong trang demo.</small><input type="file" id="file" accept="image/*"></div>
+<div class="actions"><button class="primary" id="generate">✦ Chuẩn bị tạo ảnh 3D</button><button class="soft" id="clear">Xóa nội dung</button></div>
+<p class="note">Đây là bản demo giao diện riêng tư, chưa kết nối mô hình AI nên chưa thể sinh ảnh. Khi nâng cấp lên AI tạo ảnh thật, yêu cầu và ảnh có thể được gửi đến nhà cung cấp AI để xử lý; cần thông báo rõ và bảo vệ API key ở máy chủ.</p>
+<div class="result" id="result"><label class="label">Ảnh tham khảo trên thiết bị</label><div class="preview" id="preview">Ảnh bạn chọn sẽ hiển thị tại đây.</div></div>
+</section>
+<section class="examples"><h3>Gợi ý mô tả</h3><div class="chips">
+<button class="chip">Cô gái tiên hiệp tóc đen, phụ kiện xanh ngọc</button><button class="chip">Bé chibi 3D mặc cổ trang màu hồng</button><button class="chip">Nhân vật donghua tóc bạc, áo trắng</button>
+</div></section>
+<section class="safety"><h3>Nguyên tắc sử dụng an toàn</h3><p>Chỉ tạo nội dung bạn có quyền sử dụng. Không dùng để giả mạo người thật, lừa đảo, quấy rối, xâm phạm quyền riêng tư hoặc tạo nội dung tình dục trái phép. Tôn trọng bản quyền và quyền hình ảnh của người khác. Không có công cụ nào bảo đảm mọi nội dung đều tự động hợp lệ; hãy kiểm tra yêu cầu trước khi sử dụng.</p></section>
+</main><footer>MSMC AI 3D · Bản cá nhân trên thiết bị · Blue & White</footer>
+<script>
+const p=document.getElementById('prompt'),res=document.getElementById('result'),prev=document.getElementById('preview');
+document.querySelectorAll('.chip').forEach(x=>x.onclick=()=>{p.value=x.textContent;p.focus()});
+document.getElementById('file').onchange=e=>{const f=e.target.files[0];if(!f)return;if(!f.type.startsWith('image/')){alert('Vui lòng chọn tệp hình ảnh.');e.target.value='';return}const url=URL.createObjectURL(f);const im=document.createElement('img');im.src=url;im.alt='Ảnh tham khảo';prev.replaceChildren(im);res.classList.add('show')};
+document.getElementById('clear').onclick=()=>{p.value='';document.getElementById('file').value='';prev.textContent='Ảnh bạn chọn sẽ hiển thị tại đây.';res.classList.remove('show')};
+document.getElementById('generate').onclick=()=>{if(!p.value.trim()){alert('Hãy nhập mô tả trước nhé!');p.focus();return}alert('Đã lưu ý tưởng trong phiên thử nghiệm này. Đây là bản giao diện riêng tư, chưa kết nối mô hình AI tạo ảnh thật.')};
+</script></body></html>
